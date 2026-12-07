@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibra Fest 2027 | Entradas</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <header>
+    <h1>Vibra Fest</h1>
+    <!-- Botón ☰ (solo se ve en celular) -->
+    <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#artistas">Artistas</a></li>
+        <li class="tiene-submenu">
+          <a href="#entradas">Entradas ▾</a>
+          <ul class="submenu">
+            <li><a href="#entrada-general">General</a></li>
+            <li><a href="#entrada-vip">VIP</a></li>
+            <li><a href="#entrada-palco">Palco</a></li>
+          </ul>
+        </li>
+        <li><a href="#info">Info</a></li>
+        <li><a href="#soporte">Soporte</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="inicio">
+      <p>El concierto del año</p>
+      <h2>Vibra Fest 2027</h2>
+      <p>Sábado 15 de marzo de 2027 · En el teatro central al aire libre, La Paz</p>
+      <a href="#entradas">Comprar entradas</a>
+    </section>
+    <section id="artistas">
+      <h2>Artistas</h2>
+      <article>
+        <img src="img/anthres.jpg" alt="Foto de anthres">
+        <h3>Anthres</h3>
+        <p>Dark Folk </p>
+      </article>
+      <article>
+        <img src="img/3AM.jpg" alt="Foto de 3AM">
+        <h3>3AM</h3>
+        <p>POP Urbano</p>
+      </article>
+      <article>
+        <img src="img/babi.jpg" alt="Foto de Babi">
+        <h3>Babi</h3>
+        <p>Hip Hop Lo-fi</p>
+      </article>
+    </section>
+    <section id="entradas">
+      <h2>Entradas</h2>
+      <article id="entrada-general">
+        <h3>General</h3>
+        <p>Bs 150</p>
+        <ul>
+          <li>Acceso a la zona general</li>
+          <li>Pasa al escenario principal</li>
+        </ul>
+        <a href="#contacto">Comprar</a>
+      </article>
+      <article id="entrada-vip">
+        <h3>VIP</h3>
+        <p>Bs 350</p>
+        <ul>
+          <li>Zona preferencial cerca del escenario</li>
+          <li>Ingreso rapido</li>
+          <li>Una bebida de cortesia</li>
+        </ul>
+        <a href="#contacto">Comprar</a>
+      </article>
+      <article id="entrada-palco">
+        <h3>Palco</h3>
+        <p>Bs 600</p>
+        <ul>
+          <li>Asiento numerado con la mejor vista</li>
+          <li>Acceso a baños y barra exclusivos</li>
+          <li>Dos bebidas de cortesía</li>
+        </ul>
+        <a href="#contacto">Comprar</a>
+      </article>
+    </section>
+    <section id="info">
+      <h2>Informacion</h2>
+      <h3>Lugar y horarios</h3>
+      <ul>
+        <li>Lugar: Teatro al aire libre, La Paz</li>
+        <li>Apertura de puertas: 16:00</li>
+        <li>Inicio del concierto: 18:00</li>
+      </ul>
+      <h3>Preguntas frecuentes</h3>
+      <details>
+        <summary>¿Como recibo mi entrada?</summary>
+        <p>Despues de tu pago te enviamos la entrada por WhatsApp o correo.</p>
+      </details>
+      <details>
+        <summary>¿Puedo devolver mi entrada?</summary>
+        <p>Las entradas no son reembolsables, pero puedes transferirlas a otra persona.</p>
+      </details>
+      <details>
+        <summary>¿Hay edad minima para entrar?</summary>
+        <p>Los menores de 12 años deben ir acompañados por un adulto.</p>
+      </details>
+    </section>
+    <section id="soporte">
+      <h2>Soporte tecnico</h2>
+      <p>Tuviste un problema con tu compra o tu entrada? Llena el formulario y te respondemos pronto.</p>
+      <form action="https://formspree.io/f/xeakqdre" method="POST">
+        <label for="nombre">Nombre completo</label>
+        <input type="text" id="nombre" name="nombre" required>
+        <label for="correo">Correo electronico</label>
+        <input type="email" id="correo" name="correo" required>
+        <label for="telefono">Telefono / WhatsApp</label>
+        <input type="tel" id="telefono" name="telefono">
+        <label for="tipo">Tipo de problema</label>
+        <select id="tipo" name="tipo" required>
+          <option value="">Selecciona una opción</option>
+          <option value="pago">Problema con el pago</option>
+          <option value="entrada">No recibi mi entrada</option>
+          <option value="error">Error en mis datos</option>
+          <option value="reclamo">Reclamo</option>
+          <option value="otro">Otro</option>
+        </select>
+        <label for="pedido">Numero de pedido (si lo tienes)</label>
+        <input type="text" id="pedido" name="pedido">
+        <label for="mensaje">Cuentanos que paso</label>
+        <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+        <button type="submit">Enviar reclamo</button>
+      </form>
+    </section>
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>Dudas o quieres comprar? Escríbenos:</p>
+      <ul>
+        <li><a href="https://wa.me/59163169706">WhatsApp</a></li>
+        <li><a href="mailto:entradas@vibrafest.com">entradas@vibrafest.com</a></li>
+        <li><a href="https://instagram.com/vibrafest">Instagram</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>© 2027 Vibra Fest. Todos los derechos reservados.</p>
+  </footer>
+  <script src="js/java.js"></script>
+</body>
+</html>
