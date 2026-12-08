@@ -1,24 +1,28 @@
 const botonMenu = document.querySelector('.menu-toggle');
 const menu = document.querySelector('nav');
-const itemConSubmenu = document.querySelector('.tiene-submenu');
-const enlaceSubmenu = itemConSubmenu.querySelector('a');
-/*esto hace que se habra y cierre el menu hamburguesa*/
+const itemsConSubmenu = document.querySelectorAll('.tiene-submenu');
+
+/* hace que se habra y cierre el submenu*/
 botonMenu.addEventListener('click',()=>{
     menu.classList.toggle('abierto');
 });
-// al tocar la op de entradas en el cel se abre el submenu
-enlaceSubmenu.addEventListener('click',(evento)=>{
-if(window.innerWidth<=768){
-    evento.preventDefault(); //evita que el presionar entradas te rediriga ahi
-    itemConSubmenu.classList.toggle('abierto');
-}
+//al tocar una opcion con submenuen el cel se abre su submenu
+itemsConSubmenu.forEach((item)=>{
+    const enlaceTitulo=item.querySelector('a');
+    enlaceTitulo.addEventListener('click',(evento)=>{
+        if(window.innerWidth <=768){
+            evento.preventDefault(); //evita que al presionar te dirija ahi
+            item.classList.toggle('abierto');
+        }
+    });
 });
-//al tocar cualquier op se cierra automaticamente el menu
+// al tocar cualquier otra opcion se cierra automaticamente el menu
 menu.querySelectorAll('a').forEach((enlace)=>{
     enlace.addEventListener('click',()=>{
-        if(enlace!==enlaceSubmenu){
+        const esTituloDeSubmenu=enlace.parentElement.classList.contains('tiene-submenu');
+        if(!esTituloDeSubmenu){
             menu.classList.remove('abierto');
-            itemConSubmenu.classList.remove('abierto');
+            itemsConSubmenu.forEach((item)=> item.classList.remove('abierto'));
         }
     });
 });
